@@ -2,8 +2,8 @@ package main;
 
 public class Jogador {
 
-    IQualidade qualidade;
-    ConexaoAdapter persistencia;
+    private IQualidade qualidade;
+    private ConexaoAdapter persistencia;
 
     public Jogador() {
         qualidade = new QualidadeConexao();
